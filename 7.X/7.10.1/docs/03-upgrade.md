@@ -59,8 +59,8 @@ Copy [examples/single-node/values.yaml](../examples/single-node/values.yaml) to 
 - `global.dnsName`
   - The domain name the Sysdig APIs will be served on.
 
-- `.collector.dnsName`
-  - (OpenShift installs only) Domain name the Sysdig collector will be served on. When not configured it defaults to whatever is configured for sysdig.dnsName.
+- `global.collector.dnsName`
+  - Domain name the Sysdig collector will be served on. When not configured it defaults to whatever is configured for `global.dnsName`. Set it under `global`, because the installer does not read a top-level `collector.dnsName`.
 
 - `.global.ingressNetworking`
   - The networking construct used to expose the Sysdig API and collector. Options
