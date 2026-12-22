@@ -81,6 +81,7 @@ For the full migration table, see [On-Premises Version Support](https://docs.sys
 
 ### Version 7.x
 
+- [7.11.0 Release, December 2026](https://docs.sysdig.com/en/release-notes/sysdig-on-premises-release-notes/#7110-release-december-2026)
 - [7.10.1 Release, October 2026](https://docs.sysdig.com/en/release-notes/sysdig-on-premises-release-notes/#7101-release-october-2026)
 - [7.2.2 Hotfix Release, September 2026](https://docs.sysdig.com/en/release-notes/sysdig-on-premises-release-notes/#720-release-april-2025)
 - [7.9.1 Hotfix Release, September 2026](https://docs.sysdig.com/en/release-notes/sysdig-on-premises-release-notes/#790-release-august-2026)
